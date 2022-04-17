@@ -1,5 +1,3 @@
-# PC Hardware & Software Setup
-
 ## Computer
 
 ### Hardware
