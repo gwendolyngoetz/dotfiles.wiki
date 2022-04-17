@@ -11,6 +11,7 @@ Memory      |  2  | [Corsair Vengeance RGB Pro 32GB](https://www.amazon.com/gp/p
 GPU         |  1  | [Sapphire Radeon Nitro+ RX 5700 XT](https://www.amazon.com/gp/product/B07XMNGVVD)
 Storage     |  1  | [Samsung 970 Evo 1TB NVMe](https://www.amazon.com/gp/product/B07BN217QG)
 Storage     |  1  | [WD Black 1TB SN750 NVMe](https://www.amazon.com/gp/product/B07M64QXMN)
+Case        |  1  | [Corsair Carbide 270R](https://www.amazon.com/gp/product/B01M35FI12)
 Case Fan    |  4  | [Corsair iCUE SP120 RGB Fan](https://www.amazon.com/gp/product/B07VGJMQLB)
 Case Fan    |  2  | [Corsair iCUE SP140 RGB Fan](https://www.amazon.com/gp/product/B07VHKJTMV)
 Case        |  1  | [Corsair Carbide 270R](https://www.amazon.com/gp/product/B01M35FI12)
