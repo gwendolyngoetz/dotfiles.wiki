@@ -1,6 +1,6 @@
-## Computer
+## Hardware
 
-### Hardware
+### PC
 
 Item        | Qty | Description
 ------------|-----|------------
@@ -25,36 +25,32 @@ Speakers    |  1  | [Bose Companion Series III](https://www.amazon.com/gp/produc
 Monitor     |  2  | [BenQ GW2765HT 27" 1440P](https://www.amazon.com/gp/product/B00KYCSRSG)
 Monitor     |  1  | [BenQ PD2700Q 27" 1440P](https://www.amazon.com/gp/product/B01K1INYWG)
 
-### Software
+### Streaming
 
-#### Primary Operating System
+Item         | Qty | Description
+-------------|-----|------------
+Screen       |  1  | [Elgato Green Screen](https://www.amazon.com/gp/product/B0743Z892W)
+Lighting     |  2  | [Elgato Key Light](https://www.amazon.com/gp/product/B07L755X9G)
+Microphone   |  1  | [Blue Yeti USB Mic](https://www.amazon.com/gp/product/B00N1YPXW2)
+Mic Stand    |  1  | [TONOR Adjustable Mic Stand](https://www.amazon.com/gp/product/B082W4B7SX)
+Earbuds      |  1  | [CCA C10 Better in Ear Headphones](https://www.amazon.com/gp/product/B07L6F5P5W)
+Audio Switch |  1  | [Nobsound Stereo Audio Switcher](https://www.amazon.com/gp/product/B0787X4J4V)
+Camera       |  1  | [Logitech C925-e Webcam](https://www.amazon.com/gp/product/B01DPNPJ72)
+Macro Pad    |  1  | [Elgato Stream Deck](https://www.amazon.com/gp/product/B06XKNZT1P)
+
+## Software
+
+### Primary Operating System
 
 * [Ubuntu Server](https://ubuntu.com/download/server)
   * [i3](https://i3wm.org)
   * [Polybar](https://polybar.github.io)
   * [Rofi](https://github.com/davatorium/rofi)
   * [Dunst](https://github.com/dunst-project)
+  * [OBS Studio](https://obsproject.com/)
 
-#### Secondary Operating System
+### Secondary Operating System
 
 * [Windows 10](https://www.microsoft.com/en-us/windows/get-windows-10)
   * [Steam](https://store.steampowered.com)
-
-
-## Streaming
-
-### Hardware
-
-* [Elgato Green Screen](https://www.amazon.com/gp/product/B0743Z892W)
-* [Elgato Key Light](https://www.amazon.com/gp/product/B07L755X9G) x2
-* [Blue Yeti USB Mic](https://www.amazon.com/gp/product/B00N1YPXW2)
-* [TONOR Adjustable Mic Stand](https://www.amazon.com/gp/product/B082W4B7SX)
-* [CCA C10 Better in Ear Headphones](https://www.amazon.com/gp/product/B07L6F5P5W)
-* [Nobsound Stereo Audio Switcher](https://www.amazon.com/gp/product/B0787X4J4V)
-* [Logitech C925-e Webcam](https://www.amazon.com/gp/product/B01DPNPJ72)
-* [Elgato Stream Deck](https://www.amazon.com/gp/product/B06XKNZT1P)
-
-### Software
-
-* [OBS Studio](https://obsproject.com/)
 
