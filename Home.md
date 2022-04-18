@@ -1,1 +1,1 @@
-Welcome to the dotfiles wiki!
+[PC Hardware & Software Setup](PC-Hardware-&-Software-Setup)
