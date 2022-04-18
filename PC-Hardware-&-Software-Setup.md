@@ -14,7 +14,11 @@ Storage     |  1  | [WD Black 1TB SN750 NVMe](https://www.amazon.com/gp/product/
 Case        |  1  | [Corsair Carbide 270R](https://www.amazon.com/gp/product/B01M35FI12)
 Case Fan    |  4  | [Corsair iCUE SP120 RGB Fan](https://www.amazon.com/gp/product/B07VGJMQLB)
 Case Fan    |  2  | [Corsair iCUE SP140 RGB Fan](https://www.amazon.com/gp/product/B07VHKJTMV)
-Case        |  1  | [Corsair Carbide 270R](https://www.amazon.com/gp/product/B01M35FI12)
+
+### Peripherals
+
+Item        | Qty | Description
+------------|-----|------------
 Keyboard    |  1  | [Ergodox EZ](https://ergodox-ez.com)
 Mouse       |  1  | [Logitech MX Master 2S](https://www.amazon.com/gp/product/B071Z8RZHG)
 Speakers    |  1  | [Bose Companion Series III](https://www.amazon.com/gp/product/B00CD1PTF0)
