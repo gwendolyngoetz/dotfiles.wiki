@@ -21,7 +21,7 @@ Item        | Qty | Description
 ------------|-----|------------
 Keyboard    |  1  | [Ergodox EZ](https://ergodox-ez.com)
 Mouse       |  1  | [Logitech MX Master 2S](https://www.amazon.com/gp/product/B071Z8RZHG)
-Speakers    |  1  | [Bose Companion Series III](https://www.amazon.com/gp/product/B00CD1PTF0)
+Speakers    |  1  | [Klipsch ProMedia 2.0 Multimedia Speakers](https://www.klipsch.com/products/promedia-2-0-multimedia-computer-speaker)
 Monitor     |  2  | [BenQ GW2765HT 27" 1440P](https://www.amazon.com/gp/product/B00KYCSRSG)
 Monitor     |  1  | [BenQ PD2700Q 27" 1440P](https://www.amazon.com/gp/product/B01K1INYWG)
 
