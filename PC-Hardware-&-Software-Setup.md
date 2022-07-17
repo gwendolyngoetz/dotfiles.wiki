@@ -2,18 +2,19 @@
 
 ### PC
 
-Item        | Qty | Description
-------------|-----|------------
-Motherboard |  1  | [Gigabyte X570 Aorus Master](https://www.amazon.com/gp/product/B07SSM6CLC)
-CPU         |  1  | [AMD Ryzen 7 3700X](https://www.amazon.com/gp/product/B07SXMZLPK)
-CPU Cooler  |  1  | [Cooler Master Hyper 212 Evo](https://www.amazon.com/gp/product/B005O65JXI)
-Memory      |  2  | [Corsair Vengeance RGB Pro 32GB](https://www.amazon.com/gp/product/B07GTG2T7L)
-GPU         |  1  | [Sapphire Radeon Nitro+ RX 5700 XT](https://www.amazon.com/gp/product/B07XMNGVVD)
-Storage     |  1  | [Samsung 970 Evo 1TB NVMe](https://www.amazon.com/gp/product/B07BN217QG)
-Storage     |  1  | [WD Black 1TB SN750 NVMe](https://www.amazon.com/gp/product/B07M64QXMN)
-Case        |  1  | [Corsair Carbide 270R](https://www.amazon.com/gp/product/B01M35FI12)
-Case Fan    |  4  | [Corsair iCUE SP120 RGB Fan](https://www.amazon.com/gp/product/B07VGJMQLB)
-Case Fan    |  2  | [Corsair iCUE SP140 RGB Fan](https://www.amazon.com/gp/product/B07VHKJTMV)
+Item         | Qty | Description
+-------------|-----|------------
+Motherboard  |  1  | [Gigabyte X570 Aorus Master](https://www.gigabyte.com/Motherboard/X570-AORUS-MASTER-rev-11-12)
+CPU          |  1  | [AMD Ryzen 7 3700X](https://www.amd.com/en/products/cpu/amd-ryzen-7-3700x)
+CPU Cooler   |  1  | [Cooler Master Hyper 212 Evo](https://www.coolermaster.com/catalog/coolers/cpu-air-coolers/hyper-212-evo)
+Memory       |  2  | [Corsair Vengeance RGB Pro 32GB](https://www.corsair.com/us/en/Categories/Products/Memory/Vengeance-PRO-RGB-Black/p/CMW32GX4M2C3200C16)
+GPU          |  1  | [Sapphire NITRO+ AMD RADEON RX 6900 XT SE](https://www.sapphiretech.com/en/consumer/nitro-radeon-rx-6900-xt-se-16g-gddr6)
+Power Supply |  1  | [Seasonic FOCUS GX-1000, 1000W 80+ Gold](https://seasonic.com/focus-gx?__cf_chl_tk=xudTgaCE9Y5JRDCWamgCvb45EZtGfpGhN8xWyvZWrxk-1658033623-0-gaNycGzNCP0)
+Storage      |  1  | [Samsung 970 Evo 1TB NVMe](https://www.samsung.com/us/computing/memory-storage/solid-state-drives/ssd-970-evo-nvme-m-2-1tb-mz-v7e1t0bw)
+Storage      |  1  | [WD Black 1TB SN750 NVMe](https://www.westerndigital.com/products/internal-drives/wd-black-sn750-nvme-ssd#WDS250G3X0C)
+Case         |  1  | [Corsair Carbide 270R](https://www.corsair.com/us/en/Categories/Products/Cases/Carbide-Series%E2%84%A2-270R-Windowed-ATX-Mid-Tower-Case/p/CC-9011105-WW)
+Case Fan     |  4  | [Corsair iCUE SP120 RGB Fan](https://www.corsair.com/us/en/Categories/Products/Fans/RGB-%26-LED-Fans/iCUE-SP-Series-RGB-PRO-Performance/p/CO-9050094-WW)
+Case Fan     |  2  | [Corsair iCUE SP140 RGB Fan](https://www.corsair.com/us/en/Categories/Products/Fans/RGB-%26-LED-Fans/iCUE-SP-Series-RGB-PRO-Performance/p/CO-9050096-WW)
 
 ### Peripherals
 
