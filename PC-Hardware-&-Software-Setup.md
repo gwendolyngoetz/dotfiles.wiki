@@ -54,8 +54,3 @@ Macro Pad    |  1  | [Elgato Stream Deck](https://www.amazon.com/gp/product/B06X
 
 * [Windows 10](https://www.microsoft.com/en-us/windows/get-windows-10)
   * [Steam](https://store.steampowered.com)
-
-## Streaming Setup
-
-![StreamingSetup](https://user-images.githubusercontent.com/195162/169083973-11f54361-7a9d-4033-9996-f4257c64dfd6.png)
-
