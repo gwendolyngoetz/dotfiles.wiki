@@ -4,7 +4,7 @@
 
 Item         | Qty | Description
 -------------|-----|------------
-Motherboard  |  1  | [Gigabyte X570 Aorus Master](https://www.gigabyte.com/Motherboard/X570-AORUS-MASTER-rev-11-12)
+Motherboard  |  1  | [Gigabyte X570 Aorus Master, rev 1.2](https://www.gigabyte.com/Motherboard/X570-AORUS-MASTER-rev-11-12)
 CPU          |  1  | [AMD Ryzen 7 3700X](https://www.amd.com/en/products/cpu/amd-ryzen-7-3700x)
 CPU Cooler   |  1  | [Cooler Master Hyper 212 Evo](https://www.coolermaster.com/catalog/coolers/cpu-air-coolers/hyper-212-evo)
 Memory       |  2  | [Corsair Vengeance RGB Pro 32GB](https://www.corsair.com/us/en/Categories/Products/Memory/Vengeance-PRO-RGB-Black/p/CMW32GX4M2C3200C16)
