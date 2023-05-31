@@ -21,11 +21,13 @@ Case Fan     |  2  | [Corsair iCUE SP140 RGB Fan](https://www.corsair.com/us/en/
 Item        | Qty | Description
 ------------|-----|------------
 Keyboard    |  1  | [Ergodox EZ](https://ergodox-ez.com)
-Mouse       |  1  | [Logitech MX Master 2S](https://www.amazon.com/gp/product/B071Z8RZHG)
+Mouse       |  1  | [Logitech MX Master 3S](https://www.logitech.com/en-us/products/mice/mx-master-3s.910-006556.html)
 Speakers    |  1  | [Klipsch ProMedia 2.0 Multimedia Speakers](https://www.klipsch.com/products/promedia-2-0-multimedia-computer-speaker)
 Monitor     |  2  | [BenQ GW2765HT 27" 1440P](https://www.amazon.com/gp/product/B00KYCSRSG)
 Monitor     |  1  | [BenQ PD2700Q 27" 1440P](https://www.amazon.com/gp/product/B01K1INYWG)
 UPS         |  1  | [APC UPS 1500VA UPS BX1500M](https://www.amazon.com/gp/product/B06VY6FXMM)
+USB Hub     |  1  | [CalDigit Thunderbolt 4 Element Hub](https://www.caldigit.com/thunderbolt-4-element-hub)
+KVM Switch  |  1  | [DisplayPort 1.4 KVM Switch - 2 Monitor/2 Computer](https://store.level1techs.com/products/14-kvm-switch-dual-monitor-2computer)
 
 ### Streaming
 
@@ -37,7 +39,7 @@ Microphone   |  1  | [Blue Yeti USB Mic](https://www.amazon.com/gp/product/B00N1
 Mic Stand    |  1  | [TONOR Adjustable Mic Stand](https://www.amazon.com/gp/product/B082W4B7SX)
 Earbuds      |  1  | [CCA C10 Better in Ear Headphones](https://www.amazon.com/gp/product/B07L6F5P5W)
 Audio Switch |  1  | [Nobsound Stereo Audio Switcher](https://www.amazon.com/gp/product/B0787X4J4V)
-Camera       |  1  | [Logitech C925-e Webcam](https://www.amazon.com/gp/product/B01DPNPJ72)
+Camera       |  1  | [Panasonic Lumix G7 4K Digital Camera](https://shop.panasonic.com/cameras-and-camcorders/cameras/micro-four-thirds-cameras/dmc-g7hk)
 Macro Pad    |  1  | [Elgato Stream Deck](https://www.amazon.com/gp/product/B06XKNZT1P)
 
 ## Software
