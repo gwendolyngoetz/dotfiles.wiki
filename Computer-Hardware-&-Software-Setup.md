@@ -55,3 +55,16 @@ Macro Pad    |  1  | [Elgato Stream Deck](https://www.amazon.com/gp/product/B06X
 
 * [Windows 10](https://www.microsoft.com/en-us/windows/get-windows-10)
   * [Steam](https://store.steampowered.com)
+
+
+## Secondary 
+16-inch MacBook Pro - Silver
+
+* Apple M1 Pro with 10-core CPU, 16-core GPU, 16-core Neural Engine
+* 16GB unified memory
+* 512GB SSD storage
+* 16-inch Liquid Retina XDR display
+* Three Thunderbolt 4 ports
+* HDMI port
+* SDXC card slot
+* MagSafe 3 port
