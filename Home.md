@@ -1,1 +1,1 @@
-[PC Hardware & Software Setup](PC-Hardware-&-Software-Setup)
+[Computer Hardware & Software Setup](Computer-Hardware-&-Software-Setup)
