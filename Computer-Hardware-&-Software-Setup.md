@@ -34,6 +34,7 @@ Item         | Qty | Description
 -------------|-----|------------
 Screen       |  1  | [Elgato Green Screen](https://www.amazon.com/gp/product/B0743Z892W)
 Lighting     |  2  | [Elgato Key Light](https://www.amazon.com/gp/product/B07L755X9G)
+Audio Mixer  |  1  | [RodeCaster Pro 2](https://rode.com/en-us/interfaces-and-mixers/rodecaster-series/rodecaster-pro-ii)
 Microphone   |  1  | [Blue Yeti USB Mic](https://www.amazon.com/gp/product/B00N1YPXW2)
 Mic Stand    |  1  | [TONOR Adjustable Mic Stand](https://www.amazon.com/gp/product/B082W4B7SX)
 Earbuds      |  1  | [CCA C10 Better in Ear Headphones](https://www.amazon.com/gp/product/B07L6F5P5W)
