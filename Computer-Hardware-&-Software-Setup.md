@@ -53,6 +53,8 @@ Audio Switch |  1  | [Nobsound Stereo Audio Switcher](https://www.amazon.com/gp/
 Camera       |  1  | [Panasonic Lumix G7 4K Digital Camera](https://shop.panasonic.com/cameras-and-camcorders/cameras/micro-four-thirds-cameras/dmc-g7hk)
 Macro Pad    |  1  | [Elgato Stream Deck](https://www.amazon.com/gp/product/B06XKNZT1P)
 
+[PC Part Picker](https://pcpartpicker.com/list/KzKbHG)
+
 ## Software
 
 ### Primary Operating System
