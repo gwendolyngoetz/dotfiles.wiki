@@ -16,6 +16,16 @@ Case         |  1  | [Corsair Carbide 270R](https://www.corsair.com/us/en/Catego
 Case Fan     |  4  | [Corsair iCUE SP120 RGB Fan](https://www.corsair.com/us/en/Categories/Products/Fans/RGB-%26-LED-Fans/iCUE-SP-Series-RGB-PRO-Performance/p/CO-9050094-WW)
 Case Fan     |  2  | [Corsair iCUE SP140 RGB Fan](https://www.corsair.com/us/en/Categories/Products/Fans/RGB-%26-LED-Fans/iCUE-SP-Series-RGB-PRO-Performance/p/CO-9050096-WW)
 
+### Fans
+Name      | Location
+----------|---------------
+CPU Fan   | CPU
+CPU Opt   | Top Rear
+Sys Fan 1 | Back
+Sys Fan 2 | Front Bottom
+Sys Fan 4 | Front Top
+Sys Fan 5 | Top Front
+
 ### Peripherals
 
 Item        | Qty | Description
