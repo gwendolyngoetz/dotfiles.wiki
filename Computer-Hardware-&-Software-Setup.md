@@ -13,8 +13,8 @@ Power Supply |  1  | [Seasonic FOCUS GX-1000, 1000W 80+ Gold](https://seasonic.c
 Storage      |  1  | [Samsung 970 Evo 1TB NVMe](https://www.samsung.com/us/computing/memory-storage/solid-state-drives/ssd-970-evo-nvme-m-2-1tb-mz-v7e1t0bw)
 Storage      |  1  | [WD Black 1TB SN750 NVMe](https://www.westerndigital.com/products/internal-drives/wd-black-sn750-nvme-ssd#WDS250G3X0C)
 Case         |  1  | [Corsair Carbide 270R](https://www.corsair.com/us/en/Categories/Products/Cases/Carbide-Series%E2%84%A2-270R-Windowed-ATX-Mid-Tower-Case/p/CC-9011105-WW)
-Case Fan     |  4  | [Corsair iCUE SP120 RGB Fan](https://www.corsair.com/us/en/Categories/Products/Fans/RGB-%26-LED-Fans/iCUE-SP-Series-RGB-PRO-Performance/p/CO-9050094-WW)
-Case Fan     |  2  | [Corsair iCUE SP140 RGB Fan](https://www.corsair.com/us/en/Categories/Products/Fans/RGB-%26-LED-Fans/iCUE-SP-Series-RGB-PRO-Performance/p/CO-9050096-WW)
+Case Fan     |  4  | [Corsair iCUE SP140 RGB Fan](https://www.corsair.com/us/en/Categories/Products/Fans/RGB-%26-LED-Fans/iCUE-SP-Series-RGB-PRO-Performance/p/CO-9050096-WW)
+Case Fan     |  1  | [Corsair iCUE SP120 RGB Fan](https://www.corsair.com/us/en/Categories/Products/Fans/RGB-%26-LED-Fans/iCUE-SP-Series-RGB-PRO-Performance/p/CO-9050094-WW)
 
 ### Fan Layout
 
