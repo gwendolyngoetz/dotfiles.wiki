@@ -55,7 +55,7 @@ Macro Pad    |  1  | [Elgato Stream Deck](https://www.amazon.com/gp/product/B06X
 
 [PCPartPicker - 2020](https://pcpartpicker.com/list/KzKbHG)
 
-[PCPartPicker - 2024 (tentative)](https://pcpartpicker.com/list/ThhxqR)
+[PCPartPicker - 2024](https://pcpartpicker.com/list/XDFM7R)
 
 ## Software
 
