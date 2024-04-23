@@ -1,6 +1,6 @@
 ## Hardware
 
-### PC 2020
+### PC - 2020
 
 Item         | Qty | Description
 -------------|-----|------------
