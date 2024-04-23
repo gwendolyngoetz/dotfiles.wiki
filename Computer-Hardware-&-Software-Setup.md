@@ -1,6 +1,6 @@
-# Hardware
+## Hardware
 
-## PC
+### PC 2020
 
 Item         | Qty | Description
 -------------|-----|------------
@@ -16,7 +16,7 @@ Case         |  1  | [Corsair Carbide 270R](https://www.corsair.com/us/en/Catego
 Case Fan     |  4  | [Corsair iCUE SP140 RGB Fan](https://www.corsair.com/us/en/Categories/Products/Fans/RGB-%26-LED-Fans/iCUE-SP-Series-RGB-PRO-Performance/p/CO-9050096-WW)
 Case Fan     |  1  | [Corsair iCUE SP120 RGB Fan](https://www.corsair.com/us/en/Categories/Products/Fans/RGB-%26-LED-Fans/iCUE-SP-Series-RGB-PRO-Performance/p/CO-9050094-WW)
 
-## Fan Layout
+### Fan Layout
 
 Name      | Location
 ----------|---------------
@@ -27,7 +27,7 @@ Sys Fan 2 | Front Bottom
 Sys Fan 4 | Front Top
 Sys Fan 5 | Top Front
 
-## Peripherals
+### Peripherals
 
 Item        | Qty | Description
 ------------|-----|------------
@@ -39,7 +39,7 @@ UPS         |  1  | [APC UPS 1500VA UPS BX1500M](https://www.amazon.com/gp/produ
 USB Hub     |  1  | [CalDigit Thunderbolt 4 Element Hub](https://www.caldigit.com/thunderbolt-4-element-hub)
 KVM Switch  |  1  | [DisplayPort 1.4 KVM Switch - 2 Monitor/2 Computer](https://store.level1techs.com/products/14-kvm-switch-dual-monitor-2computer)
 
-## Streaming
+### Streaming
 
 Item         | Qty | Description
 -------------|-----|------------
@@ -57,9 +57,9 @@ Macro Pad    |  1  | [Elgato Stream Deck](https://www.amazon.com/gp/product/B06X
 
 [PCPartPicker - 2024](https://pcpartpicker.com/list/XDFM7R)
 
-# Software
+## Software
 
-## Primary Operating System
+### Primary Operating System
 
 * [Ubuntu Server](https://ubuntu.com/download/server)
   * [i3](https://i3wm.org)
@@ -68,13 +68,13 @@ Macro Pad    |  1  | [Elgato Stream Deck](https://www.amazon.com/gp/product/B06X
   * [Dunst](https://github.com/dunst-project)
   * [OBS Studio](https://obsproject.com/)
 
-## Secondary Operating System
+### Secondary Operating System
 
 * [Windows 10](https://www.microsoft.com/en-us/windows/get-windows-10)
   * [Steam](https://store.steampowered.com)
 
 
-# Secondary 
+## Secondary 
 16-inch MacBook Pro - Silver
 
 * Apple M1 Pro with 10-core CPU, 16-core GPU, 16-core Neural Engine
