@@ -1,6 +1,10 @@
-## Hardware
+# Hardware
 
-### PC - 2024
+[PCPartPicker - 2020](https://pcpartpicker.com/list/KzKbHG)
+
+[PCPartPicker - 2024](https://pcpartpicker.com/list/XDFM7R)
+
+## PC - 2024
 
 Item         | Qty | Description
 -------------|-----|------------
@@ -11,12 +15,12 @@ Memory       |  1  | [G.Skill Trident Z5 64 GB ](https://www.gskill.com/product/
 GPU          |  1  | [Sapphire NITRO+ AMD RADEON RX 6900 XT SE](https://www.sapphiretech.com/en/consumer/nitro-radeon-rx-6900-xt-se-16g-gddr6)
 Power Supply |  1  | [Seasonic FOCUS GX-1000, 1000W 80+ Gold](https://seasonic.com/focus-gx?__cf_chl_tk=xudTgaCE9Y5JRDCWamgCvb45EZtGfpGhN8xWyvZWrxk-1658033623-0-gaNycGzNCP0)
 Storage      |  1  | [Crucial T700 2TB PCIe 5.0 X4 NVMe](https://www.crucial.com/ssd/t700/ct2000t700ssd3)
-Storage      |  1  | [[Samsung 970 Evo 1TB NVMe](https://www.samsung.com/us/computing/memory-storage/solid-state-drives/980-pro-pcie-4-0-nvme-ssd-1tb-mz-v8p1t0b-am/)](https://www.samsung.com/us/computing/memory-storage/solid-state-drives/980-pro-pcie-4-0-nvme-ssd-1tb-mz-v8p1t0b-am)
+Storage      |  1  | [Samsung 970 Evo 1TB NVMe](https://www.samsung.com/us/computing/memory-storage/solid-state-drives/980-pro-pcie-4-0-nvme-ssd-1tb-mz-v8p1t0b-am)
 Case         |  1  | [Fractal North XL Mesh Charcoal Black](https://www.fractal-design.com/products/cases/north/north-xl/charcoal-black/)
 Case Fan     |  3  | [Silent Wings Pro 4 140mm PWM](https://www.bequiet.com/en/casefans/3706)
 
 
-### PC - 2020
+## PC - 2020
 
 Item         | Qty | Description
 -------------|-----|------------
@@ -43,7 +47,7 @@ Sys Fan 2 | Front Bottom
 Sys Fan 4 | Front Top
 Sys Fan 5 | Top Front
 
-### Peripherals
+## Peripherals
 
 Item        | Qty | Description
 ------------|-----|------------
@@ -55,7 +59,7 @@ UPS         |  1  | [APC UPS 1500VA UPS BX1500M](https://www.amazon.com/gp/produ
 USB Hub     |  1  | [CalDigit Thunderbolt 4 Element Hub](https://www.caldigit.com/thunderbolt-4-element-hub)
 KVM Switch  |  1  | [DisplayPort 1.4 KVM Switch - 2 Monitor/2 Computer](https://store.level1techs.com/products/14-kvm-switch-dual-monitor-2computer)
 
-### Streaming
+## Streaming
 
 Item         | Qty | Description
 -------------|-----|------------
@@ -69,11 +73,7 @@ Audio Switch |  1  | [Nobsound Stereo Audio Switcher](https://www.amazon.com/gp/
 Camera       |  1  | [Panasonic Lumix G7 4K Digital Camera](https://shop.panasonic.com/cameras-and-camcorders/cameras/micro-four-thirds-cameras/dmc-g7hk)
 Macro Pad    |  1  | [Elgato Stream Deck](https://www.amazon.com/gp/product/B06XKNZT1P)
 
-[PCPartPicker - 2020](https://pcpartpicker.com/list/KzKbHG)
-
-[PCPartPicker - 2024](https://pcpartpicker.com/list/XDFM7R)
-
-## Software
+# Software
 
 ### Primary Operating System
 
