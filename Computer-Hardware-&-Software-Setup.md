@@ -1,8 +1,8 @@
 # Hardware
 
-[PCPartPicker - 2020](https://pcpartpicker.com/list/KzKbHG)
-
 [PCPartPicker - 2024](https://pcpartpicker.com/list/XDFM7R)
+
+[PCPartPicker - 2020](https://pcpartpicker.com/list/KzKbHG)
 
 ## PC - 2024
 
