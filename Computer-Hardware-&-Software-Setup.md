@@ -19,7 +19,7 @@ Storage      |  1  | [Samsung 970 Evo 1TB NVMe](https://www.samsung.com/us/compu
 Case         |  1  | [Fractal North XL Mesh Charcoal Black](https://www.fractal-design.com/products/cases/north/north-xl/charcoal-black/)
 Case Fan     |  3  | [Silent Wings Pro 4 140mm PWM](https://www.bequiet.com/en/casefans/3706)
 
-### Fan Layout (tbd)
+### Fan Layout (fill out later)
 
 Name      | Location
 ----------|---------------
