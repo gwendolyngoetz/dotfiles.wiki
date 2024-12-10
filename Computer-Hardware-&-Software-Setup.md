@@ -92,8 +92,7 @@ Macro Pad    |  1  | [Elgato Stream Deck](https://www.amazon.com/gp/product/B06X
 
 ### Secondary Operating System
 
-* [Windows 10](https://www.microsoft.com/en-us/windows/get-windows-10)
-  * [Steam](https://store.steampowered.com)
+~~[Windows 10](https://www.microsoft.com/en-us/windows/get-windows-10)~~
 
 
 ## Secondary 
