@@ -71,11 +71,6 @@ Macro Pad    |  1  | [Elgato Stream Deck](https://www.amazon.com/gp/product/B06X
   * [Dunst](https://github.com/dunst-project)
   * [OBS Studio](https://obsproject.com/)
 
-### Secondary Operating System
-
-~~[Windows 10](https://www.microsoft.com/en-us/windows/get-windows-10)~~
-
-
 ## Secondary 
 16-inch MacBook Pro - Silver
 
@@ -83,7 +78,3 @@ Macro Pad    |  1  | [Elgato Stream Deck](https://www.amazon.com/gp/product/B06X
 * 16GB unified memory
 * 512GB SSD storage
 * 16-inch Liquid Retina XDR display
-* Three Thunderbolt 4 ports
-* HDMI port
-* SDXC card slot
-* MagSafe 3 port
