@@ -19,13 +19,6 @@ Storage      |  1  | [Samsung 970 Evo 1TB NVMe](https://www.samsung.com/us/compu
 Case         |  1  | [Fractal North XL Mesh Charcoal Black](https://www.fractal-design.com/products/cases/north/north-xl/charcoal-black/)
 Case Fan     |  3  | [Silent Wings Pro 4 140mm PWM](https://www.bequiet.com/en/casefans/3706)
 
-### Fan Layout (fill out later)
-
-Name      | Location
-----------|---------------
-CPU Fan   | 
-
-
 ## PC - 2020
 
 Item         | Qty | Description
@@ -42,24 +35,13 @@ Case         |  1  | [Corsair Carbide 270R](https://www.corsair.com/us/en/Catego
 Case Fan     |  4  | [Corsair iCUE SP140 RGB Fan](https://www.corsair.com/us/en/Categories/Products/Fans/RGB-%26-LED-Fans/iCUE-SP-Series-RGB-PRO-Performance/p/CO-9050096-WW)
 Case Fan     |  1  | [Corsair iCUE SP120 RGB Fan](https://www.corsair.com/us/en/Categories/Products/Fans/RGB-%26-LED-Fans/iCUE-SP-Series-RGB-PRO-Performance/p/CO-9050094-WW)
 
-### Fan Layout
-
-Name      | Location
-----------|---------------
-CPU Fan   | CPU
-CPU Opt   | Top Rear
-Sys Fan 1 | Back
-Sys Fan 2 | Front Bottom
-Sys Fan 4 | Front Top
-Sys Fan 5 | Top Front
-
 ## Peripherals
 
 Item        | Qty | Description
 ------------|-----|------------
 Keyboard    |  1  | [Ergodox EZ](https://ergodox-ez.com)
 Mouse       |  1  | [Logitech MX Master 3S](https://www.logitech.com/en-us/products/mice/mx-master-3s.910-006556.html)
-Speakers    |  1  | [Klipsch ProMedia 2.0 Multimedia Speakers](https://www.klipsch.com/products/promedia-2-0-multimedia-computer-speaker)
+Speakers    |  1  | [iLoud Micro Monitor](https://www.ikmultimedia.com/products/iloudmm/)
 Monitor     |  2  | [GIGABYTE M32UC 32" 144Hz 4K UHD](https://www.amazon.com/gp/product/B09WPTKDQY)
 UPS         |  1  | [APC UPS 1500VA UPS BX1500M](https://www.amazon.com/gp/product/B06VY6FXMM)
 USB Hub     |  1  | [CalDigit Thunderbolt 4 Element Hub](https://www.caldigit.com/thunderbolt-4-element-hub)
