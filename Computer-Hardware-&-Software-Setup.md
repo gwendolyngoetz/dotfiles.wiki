@@ -56,8 +56,7 @@ Lighting     |  2  | [Elgato Key Light](https://www.amazon.com/gp/product/B07L75
 Audio Mixer  |  1  | [RodeCaster Pro 2](https://rode.com/en-us/interfaces-and-mixers/rodecaster-series/rodecaster-pro-ii)
 Microphone   |  1  | [Rode Procaster](https://www.amazon.com/gp/product/B001IPUJJI)
 Mic Stand    |  1  | [IXTECH Premium Microphone Boom Arm](https://www.amazon.com/gp/product/B0BJ7QGQKT)
-Earbuds      |  1  | [CCA C10 Better in Ear Headphones](https://www.amazon.com/gp/product/B07L6F5P5W)
-Audio Switch |  1  | [Nobsound Stereo Audio Switcher](https://www.amazon.com/gp/product/B0787X4J4V)
+Headphones   |  1  | [RØDE NTH-100](https://rode.com/en-us/headphones/over-ear/nth-100)
 Camera       |  1  | [Panasonic Lumix G7 4K Digital Camera](https://shop.panasonic.com/cameras-and-camcorders/cameras/micro-four-thirds-cameras/dmc-g7hk)
 Macro Pad    |  1  | [Elgato Stream Deck](https://www.amazon.com/gp/product/B06XKNZT1P)
 
